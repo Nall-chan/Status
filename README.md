@@ -42,6 +42,7 @@ Name | Style | Tests | Git<br>Stable | Git<br>Beta | Git<br>Testing | Store<br>S
 [XBee-ZigBee](https://github.com/Nall-chan/XBee-ZigBee/) | [![Check Style](https://github.com/Nall-chan/XBee-ZigBee/workflows/Check%20Style/badge.svg)](https://github.com/Nall-chan/XBee-ZigBee/actions) | [![Run Tests](https://github.com/Nall-chan/XBee-ZigBee/workflows/Run%20Tests/badge.svg)](https://github.com/Nall-chan/XBee-ZigBee/actions) | ✅ |  |  |  | ✅ | 
 [Xiaomi](https://github.com/Nall-chan/Xiaomi/) | [![Check Style](https://github.com/Nall-chan/Xiaomi/workflows/Check%20Style/badge.svg)](https://github.com/Nall-chan/Xiaomi/actions) | [![Run Tests](https://github.com/Nall-chan/Xiaomi/workflows/Run%20Tests/badge.svg)](https://github.com/Nall-chan/Xiaomi/actions) | ✅ |  |  | 🟨 | 🟨 | ✅
 [Yeelight](https://github.com/Nall-chan/Yeelight/) | [![Check Style](https://github.com/Nall-chan/Yeelight/workflows/Check%20Style/badge.svg)](https://github.com/Nall-chan/Yeelight/actions) | [![Run Tests](https://github.com/Nall-chan/Yeelight/workflows/Run%20Tests/badge.svg)](https://github.com/Nall-chan/Yeelight/actions) | ✅ |  |  | ❓ review | ✅ | ⤴
+**Anzahl im Store** | | | | | | **33** | **14** | **1**
 
 Aktuelle Anzahl der PHP-Module: 40
 
